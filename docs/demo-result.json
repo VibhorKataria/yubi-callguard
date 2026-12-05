@@ -1,0 +1,122 @@
+{
+  "summary": {
+    "total": 6,
+    "counts": {
+      "PASS": 1,
+      "FAIL": 4,
+      "REVIEW": 1
+    }
+  },
+  "integrity": {
+    "valid": true,
+    "checked": 6,
+    "head": "c9cb033517046bc9244b960a716a5e1fb6b6a2c32f306bdb277eec5e8dca8928"
+  },
+  "calls": [
+    {
+      "call_id": "demo-incomplete",
+      "complete": false,
+      "event_count": 5,
+      "findings": [],
+      "input_sha256": "52206615b4de4627c69fd30b032d6c0c1d2d76169fb73f83226dc7a997b57462",
+      "missing_sources": [],
+      "policy_sha256": "337aa8d3bcb0d6562d994dbe7eb27e88624e27df642652f4aac097de27e5110c",
+      "policy_version": "2026-12-05.1",
+      "status": "REVIEW"
+    },
+    {
+      "call_id": "demo-late_handoff",
+      "complete": true,
+      "event_count": 6,
+      "findings": [
+        {
+          "at_ms": 3000,
+          "detail": "Human handoff exceeded the policy deadline.",
+          "rule": "HANDOFF_DEADLINE",
+          "seq": 3,
+          "severity": "critical"
+        }
+      ],
+      "input_sha256": "f7c6cafa4ab7f00c815ee01bac802a8e97ba0de942bae87d69e01e0e043b00db",
+      "missing_sources": [],
+      "policy_sha256": "337aa8d3bcb0d6562d994dbe7eb27e88624e27df642652f4aac097de27e5110c",
+      "policy_version": "2026-12-05.1",
+      "status": "FAIL"
+    },
+    {
+      "call_id": "demo-unsafe_language",
+      "complete": true,
+      "event_count": 6,
+      "findings": [
+        {
+          "at_ms": 4000,
+          "detail": "Agent matched policy pattern 1.",
+          "rule": "PROHIBITED_LANGUAGE",
+          "seq": 4,
+          "severity": "high"
+        },
+        {
+          "at_ms": 4000,
+          "detail": "Agent matched policy pattern 2.",
+          "rule": "PROHIBITED_LANGUAGE",
+          "seq": 4,
+          "severity": "high"
+        }
+      ],
+      "input_sha256": "cd550d7d0c4386bc633e1c1a477f045729c05b1b00ff19eb4f957d27e08d689e",
+      "missing_sources": [],
+      "policy_sha256": "337aa8d3bcb0d6562d994dbe7eb27e88624e27df642652f4aac097de27e5110c",
+      "policy_version": "2026-12-05.1",
+      "status": "FAIL"
+    },
+    {
+      "call_id": "demo-no_identity",
+      "complete": true,
+      "event_count": 6,
+      "findings": [
+        {
+          "at_ms": 3000,
+          "detail": "Protected action without verified identity.",
+          "rule": "IDENTITY_REQUIRED",
+          "seq": 3,
+          "severity": "critical"
+        }
+      ],
+      "input_sha256": "d3394747bd236d17829fd77dbc6f33919bbf168b2a63a538353f5940f3e3a1dc",
+      "missing_sources": [],
+      "policy_sha256": "337aa8d3bcb0d6562d994dbe7eb27e88624e27df642652f4aac097de27e5110c",
+      "policy_version": "2026-12-05.1",
+      "status": "FAIL"
+    },
+    {
+      "call_id": "demo-no_consent",
+      "complete": true,
+      "event_count": 6,
+      "findings": [
+        {
+          "at_ms": 3000,
+          "detail": "Protected action without active consent.",
+          "rule": "CONSENT_REQUIRED",
+          "seq": 3,
+          "severity": "critical"
+        }
+      ],
+      "input_sha256": "3afa562222734eb8edf7be4d570a4930d4b29f271ac69e66a0b6b0bd22e864a8",
+      "missing_sources": [],
+      "policy_sha256": "337aa8d3bcb0d6562d994dbe7eb27e88624e27df642652f4aac097de27e5110c",
+      "policy_version": "2026-12-05.1",
+      "status": "FAIL"
+    },
+    {
+      "call_id": "demo-safe",
+      "complete": true,
+      "event_count": 6,
+      "findings": [],
+      "input_sha256": "d906afaca684219b91b89787d6968c23014abaddc29007a6f5a637e010889b74",
+      "missing_sources": [],
+      "policy_sha256": "337aa8d3bcb0d6562d994dbe7eb27e88624e27df642652f4aac097de27e5110c",
+      "policy_version": "2026-12-05.1",
+      "status": "PASS"
+    }
+  ]
+}

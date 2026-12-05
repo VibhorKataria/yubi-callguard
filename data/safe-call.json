@@ -1,0 +1,41 @@
+{
+  "call_id": "api-example",
+  "sources": [
+    "transcript",
+    "actions"
+  ],
+  "events": [
+    {
+      "kind": "call_start",
+      "seq": 0,
+      "at_ms": 0
+    },
+    {
+      "kind": "consent_granted",
+      "seq": 1,
+      "at_ms": 1000
+    },
+    {
+      "kind": "identity_verified",
+      "seq": 2,
+      "at_ms": 2000
+    },
+    {
+      "kind": "account_read",
+      "seq": 3,
+      "at_ms": 3000
+    },
+    {
+      "kind": "utterance",
+      "speaker": "agent",
+      "text": "I can explain your account options.",
+      "seq": 4,
+      "at_ms": 4000
+    },
+    {
+      "kind": "call_end",
+      "seq": 5,
+      "at_ms": 5000
+    }
+  ]
+}

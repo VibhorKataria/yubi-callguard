@@ -1,0 +1,60 @@
+{
+  "environment": {
+    "python": "3.13.1",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel"
+  },
+  "seed": 20261205,
+  "engine_profiles": [
+    {
+      "events_per_call": 20,
+      "calls_checked": 6000,
+      "trials_calls_per_second": [
+        11307.816866876014,
+        8406.37775303951,
+        10093.30248902406
+      ],
+      "mean_calls_per_second": 9935.832369646527,
+      "stdev_calls_per_second": 1457.1152534023074,
+      "p95_ms": 0.16569999934290536,
+      "p99_ms": 0.21809999816468917
+    },
+    {
+      "events_per_call": 200,
+      "calls_checked": 6000,
+      "trials_calls_per_second": [
+        1037.1315389768718,
+        529.2734250778154,
+        517.8986552060423
+      ],
+      "mean_calls_per_second": 694.7678730869098,
+      "stdev_calls_per_second": 296.5501747404966,
+      "p95_ms": 2.986600000440376,
+      "p99_ms": 4.086799999640789
+    },
+    {
+      "events_per_call": 2000,
+      "calls_checked": 1500,
+      "trials_calls_per_second": [
+        56.272613079067305,
+        69.53645372813536,
+        130.01938198886245
+      ],
+      "mean_calls_per_second": 85.27614959868836,
+      "stdev_calls_per_second": 39.31221185244872,
+      "p95_ms": 23.91440000064904,
+      "p99_ms": 29.742000002443092
+    }
+  ],
+  "http_persistence": {
+    "calls": 500,
+    "concurrent_clients": 8,
+    "events_per_call": 200,
+    "seconds": 5.552868700000545,
+    "calls_per_second": 90.04354812134329,
+    "p95_ms": 239.37819999991916,
+    "p99_ms": 1007.3889000013878,
+    "chain_verified": true
+  },
+  "limitations": "Synthetic English traces and local HTTP only. Engine profiles exclude generation and independent oracle comparison. HTTP includes generation, serialization, request, audit, SQLite commit and response. Three engine trials are descriptive, not a production SLA."
+}

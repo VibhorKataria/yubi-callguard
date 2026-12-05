@@ -1,0 +1,35 @@
+{
+  "environment": {
+    "python": "3.13.1",
+    "os": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel"
+  },
+  "workload": {
+    "count": 100000,
+    "seed": 42,
+    "events_per_call": "5-6",
+    "synthetic": true
+  },
+  "engine": {
+    "elapsed_seconds": 5.4761,
+    "calls_per_second": 18261.06,
+    "p50_ms": 0.0264,
+    "p95_ms": 0.0488,
+    "p99_ms": 0.0968
+  },
+  "persistence": {
+    "count": 2000,
+    "elapsed_seconds": 32.23,
+    "calls_per_second": 62.05,
+    "chain_verified": true
+  },
+  "fixture_detection": {
+    "tp": 66446,
+    "fp": 0,
+    "fn": 0,
+    "tn": 33554,
+    "precision": 1.0,
+    "recall": 1.0
+  },
+  "limitations": "Short synthetic fixtures only; precision/recall do not estimate real speech accuracy. Persistence measured separately, single writer. No ASR, network, or LLM latency."
+}

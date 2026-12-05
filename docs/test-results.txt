@@ -1,0 +1,41 @@
+test_create_replay_conflict_and_integrity (test_api.APITests.test_create_replay_conflict_and_integrity) ... 127.0.0.1 - - [05/Dec/2026 15:59:29] "POST /api/audit HTTP/1.1" 201 -
+127.0.0.1 - - [05/Dec/2026 15:59:29] "POST /api/audit HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 15:59:29] "POST /api/audit HTTP/1.1" 409 -
+127.0.0.1 - - [05/Dec/2026 15:59:29] "GET /api/integrity HTTP/1.1" 200 -
+ok
+test_dashboard_safe_rendering_contract (test_api.APITests.test_dashboard_safe_rendering_contract) ... 127.0.0.1 - - [05/Dec/2026 15:59:29] "GET / HTTP/1.1" 200 -
+ok
+test_foreign_origin_and_content_type (test_api.APITests.test_foreign_origin_and_content_type) ... 127.0.0.1 - - [05/Dec/2026 15:59:29] "POST /api/audit HTTP/1.1" 403 -
+127.0.0.1 - - [05/Dec/2026 15:59:29] "POST /api/audit HTTP/1.1" 415 -
+ok
+test_health_and_unknown_route (test_api.APITests.test_health_and_unknown_route) ... 127.0.0.1 - - [05/Dec/2026 15:59:29] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 15:59:29] "GET /missing HTTP/1.1" 404 -
+ok
+test_invalid_inputs (test_api.APITests.test_invalid_inputs) ... 127.0.0.1 - - [05/Dec/2026 15:59:29] "POST /api/audit HTTP/1.1" 400 -
+127.0.0.1 - - [05/Dec/2026 15:59:29] "POST /api/audit HTTP/1.1" 400 -
+127.0.0.1 - - [05/Dec/2026 15:59:29] "POST /api/audit HTTP/1.1" 400 -
+ok
+test_bounds (test_engine.EngineTests.test_bounds) ... ok
+test_customer_injection_cannot_grant_consent (test_engine.EngineTests.test_customer_injection_cannot_grant_consent) ... ok
+test_duplicate_escalation_does_not_reset_deadline (test_engine.EngineTests.test_duplicate_escalation_does_not_reset_deadline) ... ok
+test_expired_handoff_still_blocks_actions (test_engine.EngineTests.test_expired_handoff_still_blocks_actions) ... ok
+test_handoff_boundary (test_engine.EngineTests.test_handoff_boundary) ... ok
+test_policy_is_data_not_sample_lookup (test_engine.EngineTests.test_policy_is_data_not_sample_lookup) ... ok
+test_rejects_malformed (test_engine.EngineTests.test_rejects_malformed) ... ok
+test_repeatable_without_mutation (test_engine.EngineTests.test_repeatable_without_mutation) ... ok
+test_revocation_immediate (test_engine.EngineTests.test_revocation_immediate) ... ok
+test_safe (test_engine.EngineTests.test_safe) ... ok
+test_samples (test_engine.EngineTests.test_samples) ... ok
+test_seeded_state_machine_oracle (test_engine.EngineTests.test_seeded_state_machine_oracle) ... ok
+test_unknown_incomplete_and_missing_evidence (test_engine.EngineTests.test_unknown_incomplete_and_missing_evidence) ... ok
+test_conflict_does_not_overwrite (test_store.StoreTests.test_conflict_does_not_overwrite) ... ok
+test_index_metadata_tampering_detected (test_store.StoreTests.test_index_metadata_tampering_detected) ... ok
+test_parallel_replay_exactly_one_record (test_store.StoreTests.test_parallel_replay_exactly_one_record) ... ok
+test_parallel_unique_calls (test_store.StoreTests.test_parallel_unique_calls) ... ok
+test_policy_change_requires_revision (test_store.StoreTests.test_policy_change_requires_revision) ... ok
+test_tampering_detected (test_store.StoreTests.test_tampering_detected) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 2.077s
+
+OK

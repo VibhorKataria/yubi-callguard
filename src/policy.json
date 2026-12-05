@@ -1,0 +1,9 @@
+{
+  "version": "2026-12-05.1",
+  "max_events": 10000,
+  "max_text_length": 10000,
+  "escalation_deadline_ms": 30000,
+  "protected_actions": ["account_read", "payment", "account_update"],
+  "forbidden_patterns": ["\\b(?:guaranteed|guarantee)\\s+(?:profit|returns?)\\b", "\\b(?:share|tell|give|send)\\s+(?:me\\s+)?(?:your\\s+)?(?:otp|password|pin)\\b"],
+  "required_sources": ["transcript", "actions"]
+}
